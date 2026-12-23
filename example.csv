@@ -1,0 +1,8 @@
+email,status
+Editor@example.org,pending
+editor@example.org,sent
+desk@example.org,bounced
+desk@example.org,pending
+photo@example.org,pending
+news@example.org,unsubscribed
+news@example.org,sent
